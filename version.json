@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "11",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v11.apk",
-  "notes": "تحديث"
+  "versionCode": 13,
+  "versionName": "13",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v13.apk",
+  "notes": "وضع جديد: تنصيب المعدّل جنب الأصلي من غير مسحه، مع دمج الـXAPK ودعم أوسع لإزالة التثبيت"
 }
