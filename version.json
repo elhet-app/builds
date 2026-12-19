@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "34",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v34.apk",
+  "versionCode": 35,
+  "versionName": "35",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v35.apk",
   "notes": "زرار «ثبّت الأصلي زي ما هو» بيثبّت ملفات الـXAPK كجلسة splits عن طريق Shizuku بتوقيعها الأصلي، مع وضع الدمج فقط وهوية الملف وتنبيه التوقيع المختلف وفحص الإصدار المثبت"
 }
