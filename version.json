@@ -1,6 +1,0 @@
-{
-  "versionCode": 33,
-  "versionName": "33",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v33.apk",
-  "notes": "وضع «دمج فقط» لتجربة التطبيق الأصلي، وأول سطر في التقرير هوية الملف (حزمة/إصدار/versionCode/حجم/sha256)، وتنبيه التوقيع المختلف مع زرار إزالة النسخة القديمة، وفحص الإصدار المثبت بعد التثبيت"
-}
