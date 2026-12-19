@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "22",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v22.apk",
-  "notes": "اسم المطوّر واسم التطبيق (اختياري) بيتكتبوا جوه النسخة المعدّلة، وتحديث أوتوماتيكي مع كسر الكاش وعرض الإصدار الحالي"
+  "versionCode": 23,
+  "versionName": "23",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v23.apk",
+  "notes": "قسم «حول التطبيق» جوه El HET باسم المطوّر Ahmed Samy، مع اسم المطوّر/اسم التطبيق للتطبيقات المعدّلة والتحديث الأوتوماتيكي"
 }
