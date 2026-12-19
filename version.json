@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "19",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v19.apk",
-  "notes": "إصلاح injectDex في الوضع العادي (بقى true زي LSPatch) — ده اللي كان بيخلي الـloader يدوّر على أكواد التطبيق في مكان غلط، ورسالة واضحة لو Shizuku مش شغال"
+  "versionCode": 20,
+  "versionName": "20",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v20.apk",
+  "notes": "إصلاح كتابة الـdex: الدوال المعدّلة بقت outs_size=0 ومن غير ما نلمس منطقة try/catch، وفيه فحص dex قبل التغليف يوقف البناء ويقول اسم الدالة لو فيه أي دالة مخالفة لقواعد ART"
 }
