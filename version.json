@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "27",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v27.apk",
-  "notes": "قارئ الـZIP بقى يعتمد على الـcentral directory ويستحمل الـlocal header الغلط، مع دمج الأجزاء والتثبيت التلقائي والرابط العام"
+  "versionCode": 28,
+  "versionName": "28",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v28.apk",
+  "notes": "بوابة حماية PairIP بقت ترجع true وفحص الترخيص بقى من غير تأثير، مع دمج الأجزاء والتثبيت التلقائي والرابط العام"
 }
