@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "15",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v15.apk",
-  "notes": "توقيع v1+v2 للحاوية، تنصيب تلقائي بعد التعديل، وفحص التوقيع جوه البرنامج"
+  "versionCode": 16,
+  "versionName": "16",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v16.apk",
+  "notes": "config.json لكل تطبيق (appComponentFactory + originalSignature + targetSdk + sigBypassLevel=2)، توقيع v1+v2 في الوضعين، وطباعة قيم الإعدادات في التقرير"
 }
