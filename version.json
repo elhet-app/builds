@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "26",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v26.apk",
-  "notes": "دمج الأجزاء (XAPK) في الوضعين مع مكتبات مخزّنة ومحاذاة، تثبيت تلقائي عبر Shizuku، ورفع اختياري على رابط عام (gofile ثم 0x0.st ثم catbox)"
+  "versionCode": 27,
+  "versionName": "27",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v27.apk",
+  "notes": "قارئ الـZIP بقى يعتمد على الـcentral directory ويستحمل الـlocal header الغلط، مع دمج الأجزاء والتثبيت التلقائي والرابط العام"
 }
