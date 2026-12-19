@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "18",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v18.apk",
-  "notes": "قسم «سبب التوقف»: يقرا كراش النسخة المعدّلة من اللوج عن طريق Shizuku (logcat ثم dropbox) وزر نسخ. إصلاح قراءة شهادة التطبيقات الموقعة v2 فقط، وإضافة meta-data lspatch وdebuggable=false زي LSPatch"
+  "versionCode": 19,
+  "versionName": "19",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v19.apk",
+  "notes": "إصلاح injectDex في الوضع العادي (بقى true زي LSPatch) — ده اللي كان بيخلي الـloader يدوّر على أكواد التطبيق في مكان غلط، ورسالة واضحة لو Shizuku مش شغال"
 }
