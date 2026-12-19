@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "16",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v16.apk",
-  "notes": "config.json لكل تطبيق (appComponentFactory + originalSignature + targetSdk + sigBypassLevel=2)، توقيع v1+v2 في الوضعين، وطباعة قيم الإعدادات في التقرير"
+  "versionCode": 17,
+  "versionName": "17",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v17.apk",
+  "notes": "الوضع العادي بقى فيه loader حقيقي (زي LSPatch): config.json لكل تطبيق بشهادته الأصلية، فالتطبيقات اللي بتفحص توقيعها بتشتغل. الوضع أول سطر في التقرير، وزر «نسخ التقرير»"
 }
