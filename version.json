@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "13",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v13.apk",
-  "notes": "وضع جديد: تنصيب المعدّل جنب الأصلي من غير مسحه، مع دمج الـXAPK ودعم أوسع لإزالة التثبيت"
+  "versionCode": 14,
+  "versionName": "14",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v14.apk",
+  "notes": "إصلاح كراش الحاوية: الغلاف بقى فيه إعدادات شبكة خاصة بيه، وأي مرجع مورد مش موجود في الغلاف بيتشال"
 }
