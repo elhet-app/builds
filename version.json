@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "20",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v20.apk",
-  "notes": "إصلاح كتابة الـdex: الدوال المعدّلة بقت outs_size=0 ومن غير ما نلمس منطقة try/catch، وفيه فحص dex قبل التغليف يوقف البناء ويقول اسم الدالة لو فيه أي دالة مخالفة لقواعد ART"
+  "versionCode": 21,
+  "versionName": "21",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v21.apk",
+  "notes": "مكتبات الـloader بقت غير مضغوطة ومحاذاة 4096 جوه الـAPK (شرط dlopen)، وفيه تحقق بعد البناء بيطبع حالة كل مكتبة في التقرير"
 }
