@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "25",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v25.apk",
-  "notes": "getAcceptedIssuers بقى مش بيتلمس، ومفتاح لتعطيل/تشغيل تعطيل التثبيت كله للتشخيص، والتقرير بيقول دايماً حالة الاسم والموديول"
+  "versionCode": 26,
+  "versionName": "26",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v26.apk",
+  "notes": "دمج الأجزاء (XAPK) في الوضعين مع مكتبات مخزّنة ومحاذاة، تثبيت تلقائي عبر Shizuku، ورفع اختياري على رابط عام (gofile ثم 0x0.st ثم catbox)"
 }
