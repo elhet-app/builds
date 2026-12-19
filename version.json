@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "17",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v17.apk",
-  "notes": "الوضع العادي بقى فيه loader حقيقي (زي LSPatch): config.json لكل تطبيق بشهادته الأصلية، فالتطبيقات اللي بتفحص توقيعها بتشتغل. الوضع أول سطر في التقرير، وزر «نسخ التقرير»"
+  "versionCode": 18,
+  "versionName": "18",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v18.apk",
+  "notes": "قسم «سبب التوقف»: يقرا كراش النسخة المعدّلة من اللوج عن طريق Shizuku (logcat ثم dropbox) وزر نسخ. إصلاح قراءة شهادة التطبيقات الموقعة v2 فقط، وإضافة meta-data lspatch وdebuggable=false زي LSPatch"
 }
