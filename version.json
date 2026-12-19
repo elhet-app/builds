@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "21",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v21.apk",
-  "notes": "مكتبات الـloader بقت غير مضغوطة ومحاذاة 4096 جوه الـAPK (شرط dlopen)، وفيه تحقق بعد البناء بيطبع حالة كل مكتبة في التقرير"
+  "versionCode": 22,
+  "versionName": "22",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v22.apk",
+  "notes": "اسم المطوّر واسم التطبيق (اختياري) بيتكتبوا جوه النسخة المعدّلة، وتحديث أوتوماتيكي مع كسر الكاش وعرض الإصدار الحالي"
 }
