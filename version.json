@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "29",
-  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v29.apk",
-  "notes": "المسار النضيف لتهيئة التطبيق بقى مفروض في كل أصناف Application (attachBaseContext وonCreate) مهما كانت أسماء الأصناف، مع تعطيل بوابة الحماية وفحص الترخيص، ودمج الأجزاء والتثبيت التلقائي"
+  "versionCode": 30,
+  "versionName": "30",
+  "apk": "https://raw.githubusercontent.com/elhet-app/builds/main/ElHET-ondevice-v30.apk",
+  "notes": "فحص الترخيص رجع زي الأصل وبقى بينفذ عادي، وحكم الترخيص بقى دايمًا LICENSED، وبوابات الحماية بتتلقط من شكل الكود مش من اسمها"
 }
